@@ -36,4 +36,8 @@ Limpar e integrar as tabelas do dataset e transformá-las em informação sobre 
 
 ## Ferramentas
 
-Python e suas bibliotecas: pandas, matplotlib, seaborn e plotly.
+- Python e suas bibliotecas: pandas, matplotlib, seaborn e plotly.
+- Jupyter Notebook
+- VsCode
+- Claude
+- Git & GitHub
